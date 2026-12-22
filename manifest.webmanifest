@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "SmartBoard Repair Community",
+  "short_name": "SmartBoard",
+  "description": "أداة عربية محلية لتسجيل قياسات وصيانة بوردات الهواتف الذكية",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1420",
+  "theme_color": "#111b29",
+  "icons": [
+    {"src":"./sb-icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./sb-icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
