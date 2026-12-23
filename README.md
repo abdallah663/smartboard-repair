@@ -35,3 +35,41 @@ Issues, real feature requests, bug reports and pull requests are welcome. Please
 ## License / الترخيص
 
 This Community edition is released under the MIT license; see the existing LICENSE file. Attribution and license notices must be preserved as required by that license.
+
+
+## Project Mission
+
+SmartBoard Repair is an Arabic-first, open-source tool designed for smartphone motherboard repair technicians and hardware repair learners.
+
+The project aims to help technicians build their own measurement databases from real repair work, preserve diagnostic knowledge, and reduce repetitive troubleshooting.
+
+## Key Features
+
+- Organize devices by brand, series, and model.
+- Record diode, resistance, voltage, and current measurements.
+- Compare diagnostic measurements with saved reference records.
+- Store repair notes and images locally.
+- Export and import JSON backups.
+- Install as a Progressive Web App (PWA).
+- Work offline after the initial setup in supported browsers.
+
+## Development Roadmap
+
+- Expand the device and motherboard measurement library.
+- Document real-world repair case studies.
+- Improve diagnostic comparison tools.
+- Expand Arabic and English documentation.
+- Improve backup and data portability.
+- Collect feedback from repair technicians.
+- Welcome community contributions and bug reports.
+
+## Project Status
+
+The project is independently maintained by a smartphone hardware repair technician and is in early development.
+
+Community testing, feedback, and contributions are welcome.
+
+## License
+
+SmartBoard Repair Community is released under the MIT License.
+
