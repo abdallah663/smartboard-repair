@@ -73,3 +73,22 @@ Community testing, feedback, and contributions are welcome.
 
 SmartBoard Repair Community is released under the MIT License.
 
+
+
+## Application Screenshots / صور البرنامج
+
+### Device Library
+
+![Device Library](device-library.jpg)
+
+### Measurement Sections
+
+![Measurement Sections](measurement-sections.jpg)
+
+### Detailed Measurements
+
+![Detailed Measurements](measurement-details.jpg)
+
+### Reference Comparison
+
+![Reference Comparison](comparison.jpg)
